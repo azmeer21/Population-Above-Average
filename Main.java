@@ -25,7 +25,7 @@ class Main {
             System.out.println("Number of countries: " + count);
             System.out.println("Average population: " + avg);
             
-            System.out.println("Above average population values are:");
+            System.out.print("Above average population values are: ");
             for (int i = 0; i < count; i++) {
                 if(populations[i] > avg) {
                    System.out.println(populations[i]);
@@ -35,4 +35,5 @@ class Main {
             System.out.println("No valid population data entered.");
         }
     }
+
 }
